@@ -152,4 +152,5 @@ powershell -ExecutionPolicy Bypass -File scripts\build-release.ps1
 
 ## Contact
 
-For business inquiries: jayknocks12@gmail.com
+For business inquiries: 
+
